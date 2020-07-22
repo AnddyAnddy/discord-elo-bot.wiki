@@ -50,7 +50,7 @@ Remaining players:
 
 To pick orp, Anddy can either do: `!p @orp` or `!p 1`
 
-You can only pick players one by one, the index may change after a pick.
+The bot will tell you how many players you have to pick, if it's two, you can use `!p 1 2`, `!p @orp 2` etc.
 
 ### `!queue`
 Show the current queue.
