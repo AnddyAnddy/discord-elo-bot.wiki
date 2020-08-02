@@ -5,7 +5,7 @@ With more than one optional argument, the Nth argument must have every arguments
 Most of these commands have shortcut, use `!help [command]` to figure it.
 The titles are the channels or category where you can use these commands
 
-`<mode>` is always the N in NvsN, since it's in almost every commands, it's better to write it at the top.
+`<mode>` mode must be a mode in available modes, the N in NvsN with s or t if it's solo/team, it's better to write it at the top.
 
 # Info_chat
 
