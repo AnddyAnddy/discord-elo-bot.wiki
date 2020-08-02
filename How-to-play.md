@@ -57,7 +57,22 @@ The bot will tell you how many players you have to pick, if it's two, you can us
 ### `!queue`
 Show the current queue.
 
+
 ### Click on emojis if the map pick mode is set to "The map is picked with emojis".
+
+# Teams elo
+### `![join_with|jw] [mentions...]`
+
+Join the queue with your own team.
+
+Example in 4vs4:
+`!jw @player1 @player2 @player3`
+
+### `![leave_with|lw]`
+Leave the queue with your own team.
+
+### `!queue`
+Show the current queue.
 
 ***
 # Submit
